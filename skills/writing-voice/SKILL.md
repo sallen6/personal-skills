@@ -1,6 +1,6 @@
 ---
 name: writing-voice
-description: Write in the user's own voice for any text they will post, send or submit under their name. Use this whenever drafting or rewriting PR descriptions, replies to PR review comments, Jira ticket descriptions, comments and Testing Approach fields, Slack or Teams messages to coworkers, emails, self-evaluation or performance review text, or proofreading something they wrote, even if they don't say "in my voice" or "my tone". Also use it when they ask to shorten, simplify or "get to the point" on a draft meant for other people. Not for Claude's own replies to the user in the terminal, code comments or commit messages.
+description: Write in the user's own voice for any text they will post, send or submit under their name. Use this whenever drafting or rewriting PR descriptions, replies to PR review comments, Jira ticket descriptions, comments and Testing Approach fields, Slack or Teams messages to coworkers, emails, self-evaluation or performance review text, READMEs, docs pages, ADRs, runbooks and other documentation that teammates will read, or proofreading something they wrote, even if they don't say "in my voice" or "my tone". Also use it when they ask to shorten, simplify or "get to the point" on a draft meant for other people. Not for Claude's own replies to the user in the terminal, code comments or commit messages.
 ---
 
 # Writing in the user's voice
@@ -58,6 +58,8 @@ These keep showing up in the gap between Claude's drafts and what the user poste
 **PR descriptions.** What changed and why, decisions made along the way, and anything a reviewer must know before deploying. Simple technical English. No Claude attribution line.
 
 **Jira descriptions and testing notes.** Minimal. For a bug: a sentence on the symptom, a sentence on the cause, the fix, one acceptance criterion. For Testing Approach: setup sentence, command block, expected result sentence, repeated if there is a second check. If something can't be tested yet, say so in a sentence and say what to watch for instead.
+
+**READMEs, docs and ADRs.** Same rules, but impersonal rather than first person, since the doc outlives the author. Say what the thing is, how to use it, and what to watch out for, in that order. Short paragraphs and command blocks; headers only where a reader needs to jump to a section. When trimming an existing README, cut hard: they once asked for a README to be cut down as part of a PR cleanup. Don't pad with overviews, feature lists or "Contributing" boilerplate nobody asked for.
 
 **Messages to coworkers.** Conversational and direct, first person, as if typed straight into Slack. A few sentences on what was done and why it helps.
 
